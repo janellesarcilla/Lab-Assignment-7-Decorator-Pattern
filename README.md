@@ -12,3 +12,4 @@ The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
 
 ## UML DIAGRAM
+<img width="1202" height="760" alt="722544876-a36390ec-15e5-438c-a5c0-ad023957465a-2" src="https://github.com/user-attachments/assets/b943e85d-75f1-4f00-b6d2-86078ef98cb0" />
